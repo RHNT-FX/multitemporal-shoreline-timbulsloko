@@ -16,6 +16,9 @@ LANDSAT_OFFSET = -0.2
 
 # Sentinel-2: reflectance = (DN + S2_OFFSET_DN) / S2_QUANTIFICATION_VALUE
 S2_QUANTIFICATION_VALUE = 10000
+# -1000 comes from BOA_ADD_OFFSET, which ESA added from processing baseline 04.00.
+# Use it only for CDSE/SAFE products. GEE "COPERNICUS/S2_SR_HARMONIZED" already shifted
+# the newer scenes back to the older range, so those exports need offset 0.
 S2_OFFSET_DN = -1000
 
 # USGS Landsat 8-9 Collection 2 Level-2 Science Product Guide, Surface Reflectance section:
@@ -92,7 +95,8 @@ def baseline_to_numbers(processing_baseline: str) -> tuple[int, int]:
         3. Split on the dot when it is there, otherwise take two digits and two digits.
         4. Raise ValueError when the text does not contain two numbers.
 
-    comparing pairs of integers is safe: ("4", "00") compared as text would be wrong.
+    Why two numbers: comparing the text "4.00" with "04.00" gives the wrong answer,
+    because text comparison looks at the first character.
     """
     text = processing_baseline.strip().upper()
 
@@ -148,9 +152,12 @@ def s2_to_reflectance(digital_numbers: np.ndarray, offset_dn: int = 0,
 
     Inputs:
         digital_numbers: one Sentinel-2 band as stored in the file. Shape (rows, cols).
-        offset_dn: 0 for GEE "*_HARMONIZED" exports (the offset is already removed),
-            -1000 (S2_OFFSET_DN) for products from baseline 04.00 onward.
-            A CDSE export may already be float reflectance: check the values first.
+        offset_dn: 0 for GEE "*_HARMONIZED" exports, because that collection already
+            shifted the newer scenes back to the older DN range (see the Earth Engine
+            catalogue note for COPERNICUS/S2_SR_HARMONIZED). Use -1000 (S2_OFFSET_DN)
+            only for CDSE/SAFE products from processing baseline 04.00 onward, which
+            still carry BOA_ADD_OFFSET. A CDSE export may already be float reflectance:
+            check the values first.
         quantification_value: the DN that means reflectance 1.0. Default 10000.
 
     Returns:
@@ -163,7 +170,8 @@ def s2_to_reflectance(digital_numbers: np.ndarray, offset_dn: int = 0,
         3. Clip to 0..1, print how many pixels were clipped, then put NaN back.
 
     Check: DN 2000 with offset_dn -1000 -> 0.1.
-    Reference: ESA Sentinel-2 product specification; GEE harmonised collection.
+    Reference: ESA Sentinel-2 product specification (BOA_ADD_OFFSET); Earth Engine
+        COPERNICUS/S2_SR_HARMONIZED catalogue note (harmonised data need offset 0).
     """
     if digital_numbers.ndim != 2:
         raise ValueError(

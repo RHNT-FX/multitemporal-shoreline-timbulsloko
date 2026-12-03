@@ -35,9 +35,9 @@ reports/                laporan and slides (PDF)
 
 ## How to run
 **Colab**
-1. Mount Drive: the raw data lives in `MyDrive/pcd_timbulsloko/`. Link: _TODO_.
+1. Mount Drive: the raw data lives in `MyDrive/SEMESTER 5 - PCD/Kel4_PCD_Timbulsloko/`. Link: _TODO_.
 2. `!git clone <repo-url> && cd multitemporal-shoreline-timbulsloko && pip install -r requirements.txt`
-3. `import os; os.environ["DATA_ROOT"] = "/content/drive/MyDrive/pcd_timbulsloko"`
+3. `import os; os.environ["DATA_ROOT"] = "/content/drive/MyDrive/SEMESTER 5 - PCD/Kel4_PCD_Timbulsloko"`
 4. Open `notebooks/Tubes_PCD_Timbulsloko.ipynb` → Runtime → Run all.
 
 **Local**

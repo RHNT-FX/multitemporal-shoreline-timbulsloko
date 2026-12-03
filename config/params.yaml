@@ -6,7 +6,7 @@ project:
   seed: 2026                       # random seed for sampling / ML
 
 paths:
-  # DATA_ROOT env var overrides this (e.g. /content/drive/MyDrive/pcd_timbulsloko on Colab)
+  # DATA_ROOT env var overrides this. On Colab the shared folder is
   data_root: data
   aoi: data/aoi/aoi_timbulsloko.geojson
   sea_seed: data/vectors/sea_seed.geojson
@@ -61,11 +61,13 @@ tides:
   # so there is only one value to change.
 
 radiometry:
+  # These values must match the CONSTANTS at the top of src/shoreline/radiometry.py;
+  # tests/test_params_match_code.py fails when the two drift apart.
   landsat_scale: 0.0000275
   landsat_offset: -0.2
   s2_quantification: 10000
   s2_offset_from_baseline: "04.00" # BOA/RADIO_ADD_OFFSET = -1000 from this baseline on
-  s2_offset_dn: -1000
+  s2_offset_dn: -1000              # CDSE/SAFE L2A only; GEE "*_HARMONIZED" needs 0
 
 masks:
   landsat_qa_bits: [0, 1, 2, 3, 4] # fill, dilated cloud, cirrus, cloud, shadow

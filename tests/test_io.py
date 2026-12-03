@@ -83,6 +83,14 @@ def test_read_stack_rejects_a_single_number_instead_of_a_list(tmp_path):
         io.read_stack(raster_path, band_numbers=2)
 
 
+def test_read_stack_rejects_a_band_number_that_is_not_an_integer(tmp_path):
+    raster_path = tmp_path / "two_bands.tif"
+    write_two_band_raster(raster_path)
+
+    with pytest.raises(TypeError):
+        io.read_stack(raster_path, band_numbers=[2.5])
+
+
 def test_read_stack_reports_a_missing_file(tmp_path):
     with pytest.raises(FileNotFoundError):
         io.read_stack(tmp_path / "does_not_exist.tif")
@@ -128,6 +136,14 @@ def test_write_geotiff_rejects_four_dimensions(tmp_path):
         "crs": "EPSG:32749",
         "transform": from_origin(439230.0, 9243930.0, 10, 10),
     }
+
+    with pytest.raises(ValueError):
+        io.write_geotiff(tmp_path / "bad.tif", array, profile)
+
+
+def test_write_geotiff_rejects_a_profile_without_transform(tmp_path):
+    array = np.zeros((2, 2), dtype=np.float32)
+    profile = {"crs": "EPSG:32749"}
 
     with pytest.raises(ValueError):
         io.write_geotiff(tmp_path / "bad.tif", array, profile)

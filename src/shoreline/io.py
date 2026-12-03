@@ -51,6 +51,10 @@ def read_stack(raster_path: Path, band_numbers: list[int] | None = None) -> tupl
             raise ValueError("band_numbers is empty; give at least one band, counting from 1")
 
         for band_number in indexes_to_read:
+            if not isinstance(band_number, (int, np.integer)):
+                raise TypeError(
+                    f"every band number must be an integer, but got {band_number}"
+                )
             if band_number < 1 or band_number > dataset.count:
                 raise ValueError(
                     f"band {band_number} does not exist; this file has bands 1 to {dataset.count}"
@@ -174,6 +178,12 @@ def write_geotiff(output_path: Path, array: np.ndarray, profile: dict) -> Path:
         raise ValueError(
             "array must be 2-D (rows, cols) or 3-D (bands, rows, cols), "
             f"but its shape is {array.shape}"
+        )
+
+    if "crs" not in profile or "transform" not in profile:
+        raise ValueError(
+            "profile must contain 'crs' and 'transform', "
+            "because without them the array cannot be placed on the map"
         )
 
     is_float = np.issubdtype(array.dtype, np.floating)
