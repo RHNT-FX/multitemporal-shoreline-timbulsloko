@@ -11,6 +11,9 @@ geopandas
 scikit-image
 opencv-python-headless
 
+# testing (AGENTS.md Rule 12: pytest -q)
+pytest
+
 # optional
 earthengine-api      # scene search + AOI export only (brief rule)
 pyTMD                # tide prediction (EOT20)

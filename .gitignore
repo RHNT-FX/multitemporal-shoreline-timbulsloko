@@ -9,7 +9,6 @@ data/interim/*
 *.jp2
 *.SAFE/
 *.zip
-!data/processed/*.tif
 
 # Python / notebooks
 __pycache__/
@@ -28,3 +27,6 @@ Thumbs.db
 # Earth Engine / credentials
 *.json.key
 credentials*
+
+catatan_progress.md
+promt_thisya.md

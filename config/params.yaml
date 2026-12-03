@@ -23,6 +23,23 @@ grid:
   crs: EPSG:32749                  # WGS 84 / UTM zone 49S
   res_s2: 10                       # m
   res_landsat: 30                  # m
+  # Both grids share one top-left corner, snapped to a multiple of 30 m, so every
+  # Sentinel-2 pixel nests inside the Landsat grid (3 x 3 S2 pixels = 1 Landsat pixel).
+  # Derived from data/aoi/aoi_timbulsloko.geojson (EPSG:32749 bounding box):
+  #   x0 = floor(min_easting / 30) * 30 ; y_top = ceil(max_northing / 30) * 30
+  # Recompute both values if the AOI file changes.
+  s2_grid:
+    x0: 439230.0                   # m, left edge (easting)
+    y_top: 9243930.0               # m, top edge (northing)
+    res: 10                        # m
+    width: 1107                    # pixels, covers the whole AOI
+    height: 1219                   # pixels
+  landsat_grid:
+    x0: 439230.0                   # m
+    y_top: 9243930.0               # m
+    res: 30                        # m
+    width: 369                     # pixels
+    height: 407                    # pixels
 
 scene_selection:
   months: [5, 6, 7, 8, 9, 10]      # dry season
@@ -30,6 +47,18 @@ scene_selection:
   max_cloud_aoi_pct: 10            # our own AOI cloud % (QA_PIXEL / SCL)
   tide_tolerance_m: 0.15           # max |tide - reference level|
   pair_max_days: 3                 # Landsat/S2 near-same-date pair (E8)
+
+tides:
+  # Decided 2026-12-03. See catatan_progress.md, "Keputusan yang sudah ditetapkan".
+  source: big                      # big | pytmd_eot20 ; only "big" is implemented
+  model: SRGI-BIG                  # BIG tide model, about 5 km, assimilates Indonesian tide gauges
+  station_lon: 110.47              # deg E, the same point as data/vectors/sea_seed.geojson
+  station_lat: -6.875              # deg N, negative means south
+  datum: MSL                       # HAT | MSL | LAT ; BIG provides all three
+  reference_level_m: 0.0           # m, measured from `datum` (0.0 = mean sea level)
+  prediction_folder: tide_models/big_pasut   # relative to DATA_ROOT, holds elevation_*.txt
+  # The pass/fail threshold stays in scene_selection.tide_tolerance_m (0.15 m) above,
+  # so there is only one value to change.
 
 radiometry:
   landsat_scale: 0.0000275
