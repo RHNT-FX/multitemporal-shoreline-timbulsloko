@@ -16,6 +16,8 @@ paths:
   scenes_table: metadata/scenes.csv
   candidates_table: metadata/candidates.csv
   tides_table: metadata/tides.csv
+  pilot_export_log: metadata/pilot_export_log.json
+  batch_export_log: metadata/batch_export_log.json
   baseline_dir: data/baseline
   outputs: outputs
 

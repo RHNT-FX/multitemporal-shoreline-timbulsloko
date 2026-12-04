@@ -30,3 +30,5 @@ credentials*
 
 catatan_progress.md
 promt_thisya.md
+notebooks/01_acquisition_gee_search_colab.ipynb
+build_notebook.py

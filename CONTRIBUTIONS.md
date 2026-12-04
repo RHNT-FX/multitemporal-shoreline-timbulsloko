@@ -10,7 +10,7 @@ Every member commits under their own GitHub account. Update this log before each
 ## Summary per member (fill in at submission)
 | Member | Main responsibilities | Notebook sections | Report sections |
 |---|---|---|---|
-| M1 | | | |
+| Thisya Darmala (M1) | | | |
 | M2 | | | |
 | M3 | | | |
 | M4 | | | |

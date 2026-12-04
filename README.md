@@ -35,9 +35,9 @@ reports/                laporan and slides (PDF)
 
 ## How to run
 **Colab**
-1. Mount Drive: the raw data lives in `MyDrive/SEMESTER 5 - PCD/Kel4_PCD_Timbulsloko/`. Link: _TODO_.
+1. Mount Drive: the raw data lives in `/content/drive/MyDrive/pcd_timbulsloko/`. Link: _TODO_.
 2. `!git clone <repo-url> && cd multitemporal-shoreline-timbulsloko && pip install -r requirements.txt`
-3. `import os; os.environ["DATA_ROOT"] = "/content/drive/MyDrive/SEMESTER 5 - PCD/Kel4_PCD_Timbulsloko"`
+3. `import os; os.environ["DATA_ROOT"] = "/content/drive/MyDrive/pcd_timbulsloko"`
 4. Open `notebooks/Tubes_PCD_Timbulsloko.ipynb` → Runtime → Run all.
 
 **Local**
@@ -58,7 +58,7 @@ GEE is used **only** to search for scenes and export AOI clips. All processing i
 ## Team
 | Role | Name | NIM | Owns |
 |---|---|---|---|
-| M1 Data lead | | | acquisition, `io.py`, `radiometry.py`, `geometry.py` |
+| M1 Data lead | Thisya Darmala | | acquisition, `io.py`, `radiometry.py`, `geometry.py` |
 | M2 Segmentation lead | | | `enhance.py`, `indices.py`, `segment.py` |
 | M3 Representation & change lead | | | `contour.py`, `descriptors.py`, `change.py` |
 | M4 Evaluation & report lead | | | `evaluate.py`, baseline, report, slides |
