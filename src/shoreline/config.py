@@ -114,3 +114,29 @@ def output_dir(kind: str, create_folder: bool = True) -> Path:
         output_folder.mkdir(parents=True, exist_ok=True)
 
     return output_folder
+
+
+def resolve_scene_raster(scene_key: str, suffix: str = ".tif") -> Path:
+    """Find a scene raster inside DATA_ROOT, checking raw/ subfolders and flat root.
+
+    Inputs:
+        scene_key: scene identifier, e.g. "2016_landsat-8_20160616".
+        suffix: filename ending, e.g. ".tif" or "_cloud_prob.tif".
+
+    Returns:
+        Path to the existing raster file, or the default raw/<scene_key><suffix> path
+        if none exists yet.
+    """
+    root_folder = data_root()
+    file_name = f"{scene_key}{suffix}"
+    candidate_paths = [
+        root_folder / "raw" / file_name,
+        root_folder / "raw" / "landsat" / file_name,
+        root_folder / "raw" / "sentinel2" / file_name,
+        root_folder / file_name,
+    ]
+    for candidate_path in candidate_paths:
+        if candidate_path.exists():
+            return candidate_path
+    return candidate_paths[0]
+
