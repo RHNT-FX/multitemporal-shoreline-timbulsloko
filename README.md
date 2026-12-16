@@ -62,9 +62,9 @@ GEE is used **only** to search for scenes and export AOI clips. All processing i
 ## Team (Kelompok A4)
 | Role | Name | NIM | Owns |
 |---|---|---|---|
-| M1 Data lead | Thisya Darmala | _TODO_ | acquisition, `io.py`, `radiometry.py`, `geometry.py` |
-| M2 Segmentation lead | Muhammad Aditya Putra / Muhammad Rayhant Al Munawar _(konfirmasi)_ | 11241050 / _TODO_ | `enhance.py`, `indices.py`, `segment.py` |
-| M3 Representation, change & evaluation lead | Muhammad Aditya Putra / Muhammad Rayhant Al Munawar _(konfirmasi)_ | 11241050 / _TODO_ | `contour.py`, `descriptors.py`, `change.py`, `evaluate.py`, baseline, report |
+| M1 Data lead | Thisya Darmala | 11241083 | acquisition, `io.py`, `radiometry.py`, `geometry.py` |
+| M2 Segmentation lead | Muhammad Aditya Putra | 11241050 | `enhance.py`, `indices.py`, `segment.py` |
+| M3+M4 Representation, change & evaluation lead | Muhammad Rayhant Al Munawar | 11241059 | `contour.py`, `descriptors.py`, `change.py`, `evaluate.py`, baseline, report |
 
 ## Attribution
 Every figure carries the attribution for the data it shows:
