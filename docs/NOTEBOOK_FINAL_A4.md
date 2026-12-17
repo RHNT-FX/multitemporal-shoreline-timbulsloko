@@ -13,6 +13,8 @@ python scripts/render_final_reference_panels.py \
   --data ../pcd_timbulsloko --figures data/interim/final-a4/figures
 ```
 
+[Daftar pustaka APA 7](REFERENSI_A4.md) memuat tautan akses gratis dan rujukan per tahap.
+
 Hasil ada di `data/interim/final-a4`. Gunakan `tables/ringkasan.json` untuk menelusuri angka ringkasan, `tables/input_sha256.csv` untuk identitas raster, dan `tables/transek.csv` serta `tables/perubahan_luas_segmen.csv` untuk memeriksa perhitungan. [Dokumentasi label visual](../data/baseline/visual_reference/README.md) menjelaskan cara kedua kumpulan label dibuat.
 
 ## Notebook per tahap
