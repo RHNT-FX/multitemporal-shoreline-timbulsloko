@@ -39,6 +39,10 @@ Otsu, N. (1979). A threshold selection method from gray-level histograms. *IEEE 
 
 scikit-image developers. (n.d.). *Contour finding* (Version 0.26) [Software documentation]. scikit-image. [Akses gratis](https://scikit-image.org/docs/0.26.x/auto_examples/edges/plot_contours.html)
 
+scikit-learn developers. (n.d.). *Metrics and scoring: Quantifying the quality of predictions* [Software documentation]. scikit-learn. [Akses gratis](https://scikit-learn.org/stable/modules/model_evaluation.html)
+
+Shannon, C. E. (1948). A mathematical theory of communication. *The Bell System Technical Journal, 27*, 379–423, 623–656. [Akses gratis](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf)
+
 Tesfaye, M., & Breuer, L. (2024). Performance of water indices for large-scale water resources monitoring using Sentinel-2 data in Ethiopia. *Environmental Monitoring and Assessment, 196*, Article 467. `https://doi.org/10.1007/s10661-024-12630-1`. [Akses gratis](https://link.springer.com/article/10.1007/s10661-024-12630-1)
 
 U.S. Geological Survey. (n.d.-a). *Landsat Collection 2 quality assessment bands*. [Akses gratis](https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands)
