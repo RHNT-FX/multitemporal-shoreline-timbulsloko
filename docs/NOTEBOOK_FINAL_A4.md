@@ -1,6 +1,6 @@
 # Menjalankan notebook analisis akhir A4
 
-Buka [notebook final](../notebooks/Tubes_PCD_Timbulsloko_final.ipynb) dari root repo atau folder `notebooks`. Pilih kernel Python dengan dependensi di `requirements.txt`. Notebook juga menampilkan hasil dari eksekusi yang menyertai commit.
+Buka [notebook utama](../notebooks/Tubes_PCD_Timbulsloko.ipynb) dari root repo atau folder `notebooks`. Pilih kernel Python dengan dependensi di `requirements.txt`. Notebook juga menampilkan hasil dari eksekusi yang menyertai commit.
 
 Siapkan folder dataset tim `pcd_timbulsloko` berisi GeoTIFF dan `scenes.csv`. Folder pencarian default berada satu tingkat di atas root repo. Untuk lokasi lain, setel `DATA_ROOT` di lingkungan tempat Jupyter dijalankan. Lalu jalankan semua sel dari atas.
 
@@ -14,6 +14,20 @@ python scripts/render_final_reference_panels.py \
 ```
 
 Hasil ada di `data/interim/final-a4`. Gunakan `tables/ringkasan.json` untuk menelusuri angka ringkasan, `tables/input_sha256.csv` untuk identitas raster, dan `tables/transek.csv` serta `tables/perubahan_luas_segmen.csv` untuk memeriksa perhitungan. [Dokumentasi label visual](../data/baseline/visual_reference/README.md) menjelaskan cara kedua kumpulan label dibuat.
+
+## Notebook per tahap
+
+| Notebook | Tahap dan bukti yang dapat diperiksa |
+|---|---|
+| [01 Akuisisi](../notebooks/01_acquisition_gee_search.ipynb) | Inventaris GeoTIFF, enam tanggal pengamatan, sensor dan pasut. Sel GEE lama mendokumentasikan ekspor terdahulu dan dipakai saat perlu akuisisi ulang. |
+| [02 Eksplorasi](../notebooks/02_exploration.ipynb) | Area studi, histogram reflektansi dan komposit RGB/SWIR. Profil spektral berbasis poligon latih belum dihitung. |
+| [03 Prapemrosesan](../notebooks/03_preprocessing.ipynb) | Masker kualitas, cakupan valid, diagnostik korelasi fase serta filter median dan FFT. Uji resolusi asli 20→10 m belum dijalankan. |
+| [04 Segmentasi](../notebooks/04_segmentation_experiments.ipynb) | Indeks air, varian ambang Otsu dan metode lain, morfologi serta sensitivitas konektivitas laut–tambak. |
+| [05 Representasi dan perubahan](../notebooks/05_representation_change.ipynb) | Kontur, kode rantai Freeman, deskriptor Fourier, transek dan perubahan luas. |
+| [06 Evaluasi](../notebooks/06_evaluation.ipynb) | Skor terhadap label interpretasi visual, kappa, kesepakatan antarsensor serta skenario pasut. |
+| [07 Analisis faktor](../notebooks/07_factor_analysis.ipynb) | Tahap opsional. Tabel faktor per transek belum tersedia, sehingga modelnya belum dijalankan. |
+
+Notebook 02–06 membaca hasil analisis bersama. Jika hasil belum dibuat, sel setup menjalankan pipeline yang sama dengan notebook utama. Jalankan ulang notebook utama jika input atau algoritma berubah.
 
 ## Cakupan dan batas interpretasi
 

@@ -4,7 +4,7 @@
 
 Tugas Besar Pengolahan Citra Digital, Semester Gasal 2026/2027, Program Studi Informatika, Institut Teknologi Kalimantan.
 
-> **Status:** core pipeline modules (`src/shoreline/`), unit tests (`tests/`), helper scripts (`scripts/`), and draft notebooks (`notebooks/01–07` + `Tubes_PCD_Timbulsloko.ipynb`) are implemented. Plan documents are in `docs/`, and team verification/data items are tracked in `docs/BACKLOG_TIM.md` and `docs/REVIEW_CHECKLIST.md`.
+> **Results:** [submission notebook](notebooks/Tubes_PCD_Timbulsloko.ipynb) contains executed outputs. Notebooks 01–06 trace the analysis by stage. Notebook 07 describes the optional factor analysis. See the [reproduction guide](docs/NOTEBOOK_FINAL_A4.md) for data requirements and study limitations.
 
 ## Questions this project answers
 1. How many metres (and m/yr) has the Timbulsloko shoreline retreated between 2016 and 2026?
