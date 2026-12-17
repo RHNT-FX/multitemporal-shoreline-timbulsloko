@@ -16,13 +16,18 @@ paths:
   scenes_table: metadata/scenes.csv
   candidates_table: metadata/candidates.csv
   tides_table: metadata/tides.csv
+  batch_export_log: metadata/batch_export_log.json
   baseline_dir: data/baseline
   outputs: outputs
 
 grid:
   crs: EPSG:32749                  # WGS 84 / UTM zone 49S
-  res_s2: 10                       # m
+  res_s2: 10                       # m (native S2; current batch exported at 30 m if scale_m=30)
   res_landsat: 30                  # m
+
+export:
+  crs: EPSG:32749
+  scale_m: 30
 
 scene_selection:
   months: [5, 6, 7, 8, 9, 10]      # dry season
@@ -61,12 +66,15 @@ indices:
   candidates: [ndwi, mndwi, awei_nsh, awei_sh]
 
 segmentation:
-  threshold_method: otsu_buffer    # E3: fixed | otsu | otsu_buffer | multi_otsu | hysteresis
+  threshold_method: otsu_buffer    # E3: fixed | otsu | otsu_buffer | multi_otsu | hysteresis | adaptive
   fixed_threshold: 0.0
   otsu_bins: 256
   coastal_buffer_m: 1500
-  min_object_px_s2: 10             # 0.1 ha
-  min_object_px_landsat: 3         # 0.27 ha
+  adaptive_window_px: 101          # Gonzalez Eq. 10-78 / 10-80 local window (odd)
+  adaptive_a_std: 0.0
+  adaptive_b_mean: 1.0
+  min_object_px_s2: 10             # 0.1 ha at 10 m
+  min_object_px_landsat: 3         # 0.27 ha at 30 m
   open_radius: 1
   close_radius: 1
   sea_erosion_radius: 2            # E4 compares 0 | 1 | 2 | 3
@@ -88,3 +96,6 @@ evaluation:
   baseline_points_per_epoch: 200
   coastal_zone_points: 160
   inter_annotator_points: 50
+  edge_tolerance_px: 1.5
+  ce90_factor: 1.6449              # 90th percentile of 1D normal error
+  monte_carlo_runs: 1000
