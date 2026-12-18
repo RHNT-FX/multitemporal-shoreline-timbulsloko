@@ -60,11 +60,11 @@ PYTHONPATH=src pytest -q
 GEE is used **only** to search for scenes and export AOI clips. All processing is our own Python, as the brief requires.
 
 ## Team (Kelompok A4)
-| Role | Name | NIM | Owns |
+| Role | Name | NIM | Notebooks (.ipynb) |
 |---|---|---|---|
-| M1 Data lead | Thisya Darmala | 11241083 | acquisition, `io.py`, `radiometry.py`, `geometry.py` |
-| M2 Segmentation lead | Muhammad Aditya Putra | 11241050 | `enhance.py`, `indices.py`, `segment.py` |
-| M3+M4 Representation, change & evaluation lead | Muhammad Rayhant Al Munawar | 11241059 | `contour.py`, `descriptors.py`, `change.py`, `evaluate.py`, baseline, report |
+| M1 Data lead | Thisya Darmala | 11241083 | [01 · Acquisition](notebooks/01_acquisition_gee_search.ipynb), [02 · Exploration](notebooks/02_exploration.ipynb), [03 · Preprocessing](notebooks/03_preprocessing.ipynb) |
+| M2 Segmentation lead | Muhammad Aditya Putra | 11241050 | [03 · Preprocessing](notebooks/03_preprocessing.ipynb), [04 · Segmentation](notebooks/04_segmentation_experiments.ipynb) |
+| M3+M4 Representation, change & evaluation lead | Muhammad Rayhant Al Munawar | 11241059 | [05 · Representation & change](notebooks/05_representation_change.ipynb), [06 · Evaluation](notebooks/06_evaluation.ipynb), [07 · Optional factor analysis](notebooks/07_factor_analysis.ipynb), [Final notebook](notebooks/Tubes_PCD_Timbulsloko.ipynb) |
 
 ## Attribution
 Every figure carries the attribution for the data it shows:
