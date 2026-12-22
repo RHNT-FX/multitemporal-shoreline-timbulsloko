@@ -80,6 +80,17 @@ GEE is used **only** to search for scenes and export AOI clips. All processing i
 | 7 | Analysis and discussion | Transects, area change, evaluation, and factor analysis are computed and discussed. Notebooks 06 and 07; evaluate.py; change.py; factors.py. |
 | 8 | Machine learning | Logistic Regression and Random Forest are compared with the MNDWI threshold. Notebook 08. |
 
+## Report files (Google Drive)
+
+The proposal file is large, so it is shared through Google Drive.
+
+| Document | Google Drive link |
+|---|---|
+| Proposal | https://drive.google.com/file/d/1EEFkHEnp_tPlsoudMdoDJffeB4lVN6Q2/view?usp=drive_link |
+| Final presentation (PPT) | https://drive.google.com/file/d/1u6qdVvFkxi7od7EyS9uKQGAncKLnxXv/view?usp=drive_link |
+| Final report | https://drive.google.com/file/d/1z86aAfPdqgym2ojycRfRPBe6moFvNqv3/view?usp=drive_link |
+| Logbook | https://drive.google.com/file/d/1Hh1g_zHQQ6jryMwVCikPEzYg7eRDSDJA/view?usp=drive_link |
+
 ## Attribution
 Every figure carries the attribution for the data it shows:
 - "Contains modified Copernicus Sentinel data 2026"
