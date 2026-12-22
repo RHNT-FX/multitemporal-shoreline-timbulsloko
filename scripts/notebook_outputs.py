@@ -22,8 +22,8 @@ def prepare_outputs(repo, data, output):
     if (output / "tables/ringkasan.json").is_file():
         print("Membaca hasil dari pipeline final A4.")
         return
-    if not (data / "scenes.csv").is_file():
-        raise FileNotFoundError("Atur DATA_ROOT ke folder GeoTIFF dan scenes.csv.")
+    if not (data / "scenes.csv").is_file() and not (repo / "metadata" / "scenes.csv").is_file():
+        raise FileNotFoundError("Atur DATA_ROOT ke folder GeoTIFF dan scenes.csv, atau sediakan metadata/scenes.csv.")
     runner = repo / "scripts/run_final_analysis.py"
     run = subprocess.run(
         [sys.executable, str(runner), "--repo", str(repo), "--data", str(data),

@@ -16,3 +16,4 @@ earthengine-api      # scene search + AOI export only (brief rule)
 pyTMD                # tide prediction (EOT20)
 scikit-learn         # bonus classifier (E10)
 streamlit            # bonus UI
+statsmodels

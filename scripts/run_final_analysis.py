@@ -224,10 +224,13 @@ def area_stats(before, after, spatial_mask):
     numeric["transition_pixels"] = result["transition_matrix"].tolist()
     return numeric, result, joint
 
-def scene_inventory(data, output):
+def scene_inventory(data, output, repo=None):
     """Check every delivery raster has the same grid and a documented identity."""
     records = []
-    metadata = pd.read_csv(data / "scenes.csv").set_index("scene_key")
+    scenes_path = data / "scenes.csv"
+    if not scenes_path.is_file() and repo is not None and (repo / "metadata" / "scenes.csv").is_file():
+        scenes_path = repo / "metadata" / "scenes.csv"
+    metadata = pd.read_csv(scenes_path).set_index("scene_key")
     paths = sorted(data.glob("*.tif"))
     for path in paths:
         with rasterio.open(path) as raster:
@@ -447,7 +450,7 @@ def main(repo, data, output):
     """Execute preprocessing, reference evaluation and change analysis."""
     for folder in ("figures", "tables", "vectors"):
         (output / folder).mkdir(parents=True, exist_ok=True)
-    metadata, count = scene_inventory(data, output)
+    metadata, count = scene_inventory(data, output, repo)
     with rasterio.open(data / (PRIMARY[-1] + ".tif")) as base:
         affine = base.transform
         bounds = base.bounds
