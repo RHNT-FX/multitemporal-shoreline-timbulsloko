@@ -1,0 +1,243 @@
+year,row,col,label,confidence,reason
+2016,14,28,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,14,92,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,14,157,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,14,231,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,14,267,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,14,306,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,14,322,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,14,354,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,39,25,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,39,101,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,39,163,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,39,215,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,39,243,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,39,270,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,39,306,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,39,345,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,64,38,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,64,83,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,64,155,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,64,212,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,64,237,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,64,258,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,64,288,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,64,353,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,88,24,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,88,90,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,88,147,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,88,203,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,88,226,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,88,255,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,88,300,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,88,344,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,111,26,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,111,83,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,111,152,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,111,200,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,111,226,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,111,251,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,111,282,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,111,345,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,137,40,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,137,91,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,137,138,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,137,181,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,137,211,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,137,237,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,137,280,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,137,342,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,161,24,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,161,76,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,161,131,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,161,179,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,161,202,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,161,225,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,161,275,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,161,354,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,184,36,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,184,98,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,184,145,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,184,174,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,184,194,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,184,211,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,184,274,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,184,350,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,207,15,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,207,73,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,207,125,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,207,163,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,207,195,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,207,213,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,207,291,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,207,354,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,228,29,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,228,67,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,228,120,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,228,152,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,228,175,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,228,189,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,228,302,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,228,356,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,251,18,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,251,54,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,251,100,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,251,126,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,251,149,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,251,309,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,251,350,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,273,23,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,273,62,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,273,90,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,273,117,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,273,147,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,273,325,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,273,351,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,296,22,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,296,47,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,296,73,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,296,94,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,296,348,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,321,15,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,321,36,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,321,64,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2016,321,82,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,321,326,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,321,363,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,370,26,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2016,370,55,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,370,306,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,370,340,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,370,365,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2016,389,62,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,389,163,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,389,222,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,389,310,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2016,389,352,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,14,29,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,14,87,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,14,152,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,14,214,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,14,258,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,14,296,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,14,319,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,14,353,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,39,40,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,39,83,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,39,156,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,39,207,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,39,243,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,39,272,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,39,302,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,39,350,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,64,20,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,64,94,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,64,162,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,64,215,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,64,237,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,64,253,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,64,291,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,64,345,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,88,38,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,88,96,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,88,140,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,88,203,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,88,227,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,88,248,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,88,291,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,88,350,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,111,22,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,111,74,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,111,152,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,111,192,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,111,221,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,111,245,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,111,279,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,111,347,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,137,21,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,137,81,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,137,136,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,137,185,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,137,210,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,137,232,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,137,278,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,137,348,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,161,43,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,161,98,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,161,137,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,161,176,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,161,207,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,161,225,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,161,282,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,161,352,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,184,20,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,184,66,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,184,133,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,184,172,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,184,195,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,184,218,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,184,287,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,184,349,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,207,35,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,207,92,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,207,121,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,207,158,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,207,192,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,207,210,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,207,302,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,207,352,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,228,28,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,228,67,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,228,113,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,228,154,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,228,175,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,228,308,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,228,349,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,251,17,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,251,55,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,251,95,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,251,125,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,251,159,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,251,334,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,251,360,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,275,27,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,275,64,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,275,96,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,275,113,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,275,134,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,275,332,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,275,360,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,293,21,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,293,56,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,293,83,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,293,108,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,293,332,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,293,359,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,316,21,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,316,55,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,316,77,1,sedang,Air pesisir tampak tersambung langsung ke laut
+2026,316,135,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,316,335,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,316,359,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,347,13,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,347,31,1,tinggi,Laut terbuka dengan tekstur air kontinu
+2026,347,62,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,347,70,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,347,122,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,347,143,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,347,340,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,347,361,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,379,31,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,379,48,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,379,114,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,379,189,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,379,319,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,379,343,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,379,359,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,392,54,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,392,100,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,392,122,0,sedang,Vegetasi atau permukaan nonlaut dekat tepi pesisir
+2026,392,203,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,392,239,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,392,310,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
+2026,392,356,0,tinggi,Area darat atau petak tambak di balik pemisah yang terlihat
