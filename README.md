@@ -59,12 +59,26 @@ PYTHONPATH=src pytest -q
 
 GEE is used **only** to search for scenes and export AOI clips. All processing is our own Python, as the brief requires.
 
-## Team (Kelompok A4)
-| Role | Name | NIM | Notebooks (.ipynb) |
+## Contributions
+
+| NIM | Member | Contributions | Key outputs |
 |---|---|---|---|
-| M1 Data lead | Thisya Darmala | 11241083 | [01 · Acquisition](notebooks/01_acquisition_gee_search.ipynb), [02 · Exploration](notebooks/02_exploration.ipynb), [03 · Preprocessing](notebooks/03_preprocessing.ipynb) |
-| M2 Segmentation lead | Muhammad Aditya Putra | 11241050 | [03 · Preprocessing](notebooks/03_preprocessing.ipynb), [04 · Segmentation](notebooks/04_segmentation_experiments.ipynb) |
-| M3+M4 Representation, change & evaluation lead | Muhammad Rayhant Al Munawar | 11241059 | [05 · Representation & change](notebooks/05_representation_change.ipynb), [06 · Evaluation](notebooks/06_evaluation.ipynb), [07 · Optional factor analysis](notebooks/07_factor_analysis.ipynb), [Final notebook](notebooks/Tubes_PCD_Timbulsloko.ipynb) |
+| 11241083 | Thisya Darmala | Acquired satellite imagery, explored data characteristics, and cleaned the data for processing. Trained the machine learning model, wrote the final report, and cleaned the notebooks and final outputs. | Notebooks 01, 02, 03, and 08; metadata/scenes.csv; data/aoi/aoi_timbulsloko.geojson; final report; Tubes_PCD_Timbulsloko.ipynb |
+| 11241050 | Muhammad Aditya Putra | Designed the project folder structure, ran preprocessing, segmented sea and land, extracted features for each epoch, and prepared the final presentation. | Project folder structure; Notebooks 03 and 04; sea-land masks and per-epoch features; final presentation |
+| 11241059 | Muhammad Rayhant Al Munawar | Audited work results, set project rules and documentation, built shoreline contour representation, evaluated results, and wrote the proposal. | Audit results; rule documents (docs/rules, AGENTS.md); Notebooks 05 and 06; Proposal_Tubes_PCD_KelA4_Timbulsloko.docx |
+
+## Applied pipeline stages
+
+| No | Pipeline stage | How it is applied in the project |
+|---|---|---|
+| 1 | Image acquisition | Satellite scenes are searched and exported, then loaded as GeoTIFF files. Notebook 01; io.py; radiometry.py. |
+| 2 | Data exploration | The area, histograms, and spectral characteristics are checked before processing. Notebook 02. |
+| 3 | Preprocessing | Radiometric scaling, masking, reprojection, and enhancement are applied. Notebook 03; radiometry.py; geometry.py; enhance.py. |
+| 4 | Processing and segmentation | Water indices and Otsu thresholds are used to separate sea and land. Notebook 04; indices.py; segment.py. |
+| 5 | Feature extraction | Per-epoch masks, contours, and change features are extracted. Notebooks 04 and 05; change.py. |
+| 6 | Representation and description | Shoreline contours are converted to chain code and Fourier descriptors. Notebook 05; contour.py; descriptors.py. |
+| 7 | Analysis and discussion | Transects, area change, evaluation, and factor analysis are computed and discussed. Notebooks 06 and 07; evaluate.py; change.py; factors.py. |
+| 8 | Machine learning | Logistic Regression and Random Forest are compared with the MNDWI threshold. Notebook 08. |
 
 ## Attribution
 Every figure carries the attribution for the data it shows:
